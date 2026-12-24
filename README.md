@@ -1,16 +1,38 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**heraldmeyster/heraldmeyster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://demolab.com" alt="Typing SVG" />
 
-Here are some ideas to get you started:
+<p>
+  <a href="https://t.me">
+    <img src="https://shields.io" alt="Telegram" />
+  </a>
+  <a href="https://github.com">
+    <img src="https://shields.io" alt="GitHub" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### `>_` SYSTEM_SPECS // TECH STACK
+```text
+[CORE_LANGUAGES]  :: C++17 / C11 | Objective-C | x86_64 & ARM64 Assembly
+[GRAPHICS_ENGINE] :: RenderWare (reVC / re3) | OpenGL ES 3.0 | SDL2 | ImGui
+[NETWORK_LAYER]   :: RakNet | Custom Packet Hooks | CRMP / SA-MP Mobile
+[BUILD_PIPELINE]  :: CMake | Ninja | Cross-Compilation Toolchains (iOS/Android)
+```
+
+### `>_` ACTIVE_MODULES // PROJECTS
+* **`[01]`** <a href="https://github.com"><b>reVC-iOS</b></a> — Native ARM64 port of *Grand Theft Auto: Vice City* (`reVC`) for iOS using OpenGL ES, SDL2 and OpenAL-Soft, built as a foundation for custom multiplayer.
+
+---
+
+<div align="center">
+
+<img src="https://vercel.app" alt="GitHub Stats" />
+<br/>
+<img src="https://vercel.app" alt="Top Languages" />
+
+</div>
+
