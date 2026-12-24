@@ -51,7 +51,7 @@ NETWORK_AND_MULTIPLAYER:
 | MODULE ID | REPOSITORY | ARCHITECTURE & DESCRIPTION | STATUS |
 | :--- | :--- | :--- | :--- |
 | **`[MOD_01]`** | **[`reVC-iOS`](https://github.com)** | Нативный ARM64-порт *GTA: Vice City* (`reVC`) для iOS (`OpenGL ES`, `SDL2`, `OpenAL`). Фундамент под кастомный мобильный мультиплеер. | 🟧 **`ACTIVE`** |
-| **`[MOD_02]`** | **`KRPMP_MOBILE`** | Мобильный клиент и сетевой слой на базе RenderWare + RakNet для кроссплатформенного мультиплеера. | 🟨 **`IN_DEV`** |
+| **`[MOD_02]`** | **`Millenium`** | Мобильный клиент и сетевой слой на базе RenderWare + RakNet для кроссплатформенного мультиплеера. | 🟨 **`IN_DEV`** |
 
 ---
 
