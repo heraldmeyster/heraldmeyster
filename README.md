@@ -1,50 +1,62 @@
 <div align="center">
 
-```text
- ██████╗ █████╗ ███████╗███████╗ █████╗ ██████╗ 
-██╔════╝██╔══██╗██╔════╝██╔════╝██╔══██╗██╔══██╗
-██║     ███████║█████╗  ███████╗███████║██████╔╝
-██║     ██╔══██║██╔══╝  ╚════██║██╔══██║██╔══██╗
-╚██████╗██║  ██║███████╗███████║██║  ██║██║  ██║
- ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
-██████╗ ███████╗██╗   ██╗███████╗██████╗ ███████╗███████╗
-██╔══██╗██╔════╝██║   ██║██╔════╝██╔══██╗██╔════╝██╔════╝
-██████╔╝█████╗  ██║   ██║█████╗  ██████╔╝███████╗█████╗  
-██╔══██╗██╔══╝  ╚██╗ ██╔╝██╔══╝  ██╔══██╗╚════██║██╔══╝  
-██║  ██║███████╗ ╚████╔╝ ███████╗██║  ██║███████║███████╗
-╚═╝  ╚═╝╚══════╝  ╚═══╝  ╚══════╝╚═╝  ╚═╝╚══════╝╚══════╝
+```yaml
+# ==============================================================================
+#  ██████╗ █████╗ ███████╗███████╗ █████╗ ██████╗     ██████╗ ███████╗██╗   ██╗
+# ██╔════╝██╔══██╗██╔════╝██╔════╝██╔══██╗██╔══██╗    ██╔══██╗██╔════╝██║   ██║
+# ██║     ███████║█████╗  ███████╗███████║██████╔╝    ██████╔╝█████╗  ██║   ██║
+# ██║     ██╔══██║██╔══╝  ╚════██║██╔══██║██╔══██╗    ██╔══██╗██╔══╝  ╚██╗ ██╔╝
+# ╚██████╗██║  ██║███████╗███████║██║  ██║██║  ██║    ██║  ██║███████╗ ╚████╔╝ 
+#  ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝    ╚═╝  ╚═╝╚══════╝  ╚═══╝  
+# ==============================================================================
+NODE_ID: "HERALDMEYSTER // CAESAR_REVERSE"
+STATUS:  "ONLINE [ARM64_TARGET_LOCKED]"
+COMMS:   "https://t.me"
 ```
 
-**`[ SYSTEM: ONLINE ]`** • **`[ ROLE: C++ / REVERSE ENGINEER ]`** • **`[ TG: @recaesarverse ]`**
+**🟧 `SYSTEM_ROLE: C++ / REVERSE ENGINEER` &nbsp;|&nbsp; 🟧 `TARGET: iOS & ANDROID PORTS` &nbsp;|&nbsp; 🟧 `TG: @recaesarverse`**
 
 </div>
----
-
-### `>_` SYSTEM_SPECS // TECH STACK
-
-| SUBSYSTEM | CONFIGURATION & MODULES |
-| :--- | :--- |
-| **`[0x01] LANGUAGES`** | `C++17 / C11` • `Objective-C` • `ARM64 / x86_64 Assembly` |
-| **`[0x02] ENGINE & GFX`** | `RenderWare (reVC / re3)` • `OpenGL ES 3.0` • `SDL2` • `Dear ImGui` |
-| **`[0x03] NETWORKING`** | `RakNet` • `Custom Packet Hooks` • `CRMP / SA-MP Mobile Clients` |
-| **`[0x04] BUILD_TOOLS`** | `CMake` • `Ninja` • `Linux-to-iOS Cross-Compilation` • `GitHub Actions` |
 
 ---
 
-### `>_` ACTIVE_MODULES // REPOSITORIES
+### 🟧 `0x01 // CORE_ARCHITECTURE`
 
-* **`[MODULE_01]`** **`reVC-iOS`** — Нативный ARM64-порт *Grand Theft Auto: Vice City* (`reVC`) для iOS на базе OpenGL ES, SDL2 и OpenAL-Soft как основа под кастомный мультиплеерный клиент.
+```yaml
+LANGUAGES:
+  - C++17 / C11 (Engine & Memory Hooks)
+  - Objective-C / C (iOS Native Bridge)
+  - ARM64 / x86_64 Assembly (Reverse Engineering)
 
----
+GRAPHICS_AND_AUDIO:
+  - RenderWare Engine (reVC / re3)
+  - OpenGL ES 3.0 / GLSL Shaders
+  - SDL2 & OpenAL-Soft
 
-### `>_` TELEMETRY // CONTACT
-
-```text
-> HOST      :: https://github.com
-> TELEGRAM  :: @recaesarverse
-> TARGET    :: iOS (ARM64) / Android / Cross-Platform C++
-> STATUS    :: BUILDING THE FUTURE OF MOBILE MULTIPLAYER...
+NETWORK_AND_MULTIPLAYER:
+  - RakNet Protocol & Custom RPC Hooks
+  - CRMP / SA-MP Mobile Client Architecture
 ```
+
+---
+
+### 🟧 `0x02 // ACTIVE_DEPLOYMENTS`
+
+| MODULE ID | REPOSITORY | ARCHITECTURE & DESCRIPTION | STATUS |
+| :--- | :--- | :--- | :--- |
+| **`[MOD_01]`** | **[`reVC-iOS`](https://github.com)** | Нативный ARM64-порт *GTA: Vice City* (`reVC`) для iOS (`OpenGL ES`, `SDL2`, `OpenAL`). Фундамент под кастомный мобильный мультиплеер. | 🟧 **`ACTIVE`** |
+| **`[MOD_02]`** | **`KRPMP_MOBILE`** | Мобильный клиент и сетевой слой на базе RenderWare + RakNet для кроссплатформенного мультиплеера. | 🟨 **`IN_DEV`** |
+
+---
+
+### 🟧 `0x03 // DIRECT_UPLINK`
+
+```yaml
+GITHUB_HANDLE:   "heraldmeyster"
+TELEGRAM_LINK:   "https://t.me"
+BUILD_PIPELINE:  "CMake + Ninja + GitHub Actions CI/CD"
+```
+
 
 
 
