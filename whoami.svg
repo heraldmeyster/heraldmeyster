@@ -1,0 +1,50 @@
+<svg width="850" height="295" viewBox="0 0 850 295" fill="none" xmlns="http://w3.org">
+  <rect x="1" y="1" width="848" height="293" rx="14" fill="#120B08" stroke="#3D2214" stroke-width="1.5"/>
+  
+  <!-- Title Bar -->
+  <circle cx="24" cy="22" r="5" fill="#FF5F56"/>
+  <circle cx="42" cy="22" r="5" fill="#FFBD2E"/>
+  <circle cx="60" cy="22" r="5" fill="#27C93F"/>
+  <text x="82" y="26" fill="#7A5A46" font-family="monospace" font-size="12">// whoami</text>
+  <text x="735" y="26" fill="#7A5A46" font-family="monospace" font-size="12">~/libcaesar.dylib</text>
+  <line x1="1" y1="42" x2="849" y2="42" stroke="#29170E" stroke-width="1"/>
+
+  <!-- Command -->
+  <text x="26" y="72" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="bold">$ nm -C libcaesar.dylib --defined-only</text>
+
+  <!-- Symbols Table -->
+  <text x="26" y="106" fill="#6E4E3A" font-family="monospace" font-size="12.5">0x00000010</text>
+  <text x="122" y="106" fill="#FF9E00" font-family="monospace" font-size="12.5" font-weight="bold">T</text>
+  <text x="148" y="106" fill="#FFF3E6" font-family="monospace" font-size="12.5">caesar::reverse(RenderWare&amp;)</text>
+  <text x="480" y="106" fill="#8C6650" font-family="monospace" font-size="12.5">// reVC &amp; re3 — arm64, zero guesswork</text>
+
+  <text x="26" y="131" fill="#6E4E3A" font-family="monospace" font-size="12.5">0x00000024</text>
+  <text x="122" y="131" fill="#FF9E00" font-family="monospace" font-size="12.5" font-weight="bold">T</text>
+  <text x="148" y="131" fill="#FFF3E6" font-family="monospace" font-size="12.5">caesar::cpp::rewrite(Binary&amp;)</text>
+  <text x="480" y="131" fill="#8C6650" font-family="monospace" font-size="12.5">// clean C++17 ports, native speed</text>
+
+  <text x="26" y="156" fill="#6E4E3A" font-family="monospace" font-size="12.5">0x00000038</text>
+  <text x="122" y="156" fill="#FF9E00" font-family="monospace" font-size="12.5" font-weight="bold">T</text>
+  <text x="148" y="156" fill="#FFF3E6" font-family="monospace" font-size="12.5">caesar::ios::native(UIKit&amp;)</text>
+  <text x="480" y="156" fill="#8C6650" font-family="monospace" font-size="12.5">// OpenGL ES 3.0, SDL2, OpenAL-Soft</text>
+
+  <text x="26" y="181" fill="#6E4E3A" font-family="monospace" font-size="12.5">0x0000004c</text>
+  <text x="122" y="181" fill="#FF9E00" font-family="monospace" font-size="12.5" font-weight="bold">T</text>
+  <text x="148" y="181" fill="#FFF3E6" font-family="monospace" font-size="12.5">caesar::net::raknet(Packet*)</text>
+  <text x="480" y="181" fill="#8C6650" font-family="monospace" font-size="12.5">// custom RPC &amp; mobile multiplayer</text>
+
+  <text x="26" y="206" fill="#6E4E3A" font-family="monospace" font-size="12.5">0x00000060</text>
+  <text x="122" y="206" fill="#FF9E00" font-family="monospace" font-size="12.5" font-weight="bold">T</text>
+  <text x="148" y="206" fill="#FFF3E6" font-family="monospace" font-size="12.5">caesar::ui::imgui(Viewport&amp;)</text>
+  <text x="480" y="206" fill="#8C6650" font-family="monospace" font-size="12.5">// touch controls &amp; custom HUD overlays</text>
+
+  <text x="26" y="231" fill="#6E4E3A" font-family="monospace" font-size="12.5">0x00000074</text>
+  <text x="122" y="231" fill="#FF6B00" font-family="monospace" font-size="12.5" font-weight="bold">T</text>
+  <text x="148" y="231" fill="#9E765E" font-family="monospace" font-size="12.5">caesar::sleep()</text>
+  <text x="480" y="231" fill="#6E4E3A" font-family="monospace" font-size="12.5">// symbol stripped in release</text>
+
+  <!-- Prompt Box -->
+  <rect x="24" y="250" width="802" height="28" rx="6" fill="#0B0705" stroke="#2E190E" stroke-width="1"/>
+  <text x="36" y="268" fill="#FF6B00" font-family="monospace" font-size="13" font-weight="bold">$</text>
+  <rect x="52" y="257" width="8" height="14" fill="#FF6B00"/>
+</svg>
