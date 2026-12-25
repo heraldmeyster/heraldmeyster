@@ -1,0 +1,68 @@
+<svg width="850" height="310" viewBox="0 0 850 310" fill="none" xmlns="http://w3.org">
+  <rect x="1" y="1" width="848" height="308" rx="14" fill="#120B08" stroke="#3D2214" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <circle cx="24" cy="22" r="5" fill="#FF5F56"/>
+  <circle cx="42" cy="22" r="5" fill="#FFBD2E"/>
+  <circle cx="60" cy="22" r="5" fill="#27C93F"/>
+  <text x="82" y="26" fill="#7A5A46" font-family="monospace" font-size="12">// stack</text>
+  <text x="780" y="26" fill="#7A5A46" font-family="monospace" font-size="12">~/stack</text>
+  <line x1="1" y1="42" x2="849" y2="42" stroke="#29170E" stroke-width="1"/>
+
+  <!-- Column 1: systems/ -->
+  <text x="30" y="70" fill="#FF7A1A" font-family="monospace" font-size="12" font-weight="bold">systems/</text>
+  <text x="255" y="70" fill="#6E4E3A" font-family="monospace" font-size="11">05</text>
+
+  <rect x="26" y="82" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="42" y="102" fill="#FFF3E6" font-family="monospace" font-size="12">C++17 / C11</text>
+
+  <rect x="26" y="120" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="42" y="140" fill="#FFF3E6" font-family="monospace" font-size="12">ARM64 / x86_64 ASM</text>
+
+  <rect x="26" y="158" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="42" y="178" fill="#FFF3E6" font-family="monospace" font-size="12">Reverse Engineering</text>
+
+  <rect x="26" y="196" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="42" y="216" fill="#FFF3E6" font-family="monospace" font-size="12">CMake &amp; Ninja</text>
+
+  <rect x="26" y="234" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="42" y="254" fill="#FFF3E6" font-family="monospace" font-size="12">Memory &amp; Binary Hooks</text>
+
+  <!-- Column 2: mobile/ -->
+  <text x="306" y="70" fill="#FF7A1A" font-family="monospace" font-size="12" font-weight="bold">mobile/</text>
+  <text x="531" y="70" fill="#6E4E3A" font-family="monospace" font-size="11">05</text>
+
+  <rect x="302" y="82" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="318" y="102" fill="#FFF3E6" font-family="monospace" font-size="12">iOS (Objective-C / UIKit)</text>
+
+  <rect x="302" y="120" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="318" y="140" fill="#FFF3E6" font-family="monospace" font-size="12">Android (NDK / JNI)</text>
+
+  <rect x="302" y="158" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="318" y="178" fill="#FFF3E6" font-family="monospace" font-size="12">OpenGL ES 3.0</text>
+
+  <rect x="302" y="196" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="318" y="216" fill="#FFF3E6" font-family="monospace" font-size="12">SDL2 &amp; OpenAL-Soft</text>
+
+  <rect x="302" y="234" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="318" y="254" fill="#FFF3E6" font-family="monospace" font-size="12">Cross-Compile CI/CD</text>
+
+  <!-- Column 3: games & net/ -->
+  <text x="582" y="70" fill="#FF7A1A" font-family="monospace" font-size="12" font-weight="bold">games &amp; net/</text>
+  <text x="807" y="70" fill="#6E4E3A" font-family="monospace" font-size="11">05</text>
+
+  <rect x="578" y="82" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="594" y="102" fill="#FFF3E6" font-family="monospace" font-size="12">RenderWare (reVC / re3)</text>
+
+  <rect x="578" y="120" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="594" y="140" fill="#FFF3E6" font-family="monospace" font-size="12">GTA: Vice City / SA</text>
+
+  <rect x="578" y="158" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="594" y="178" fill="#FFF3E6" font-family="monospace" font-size="12">RakNet Networking</text>
+
+  <rect x="578" y="196" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="594" y="216" fill="#FFF3E6" font-family="monospace" font-size="12">Custom RPC &amp; Packets</text>
+
+  <rect x="578" y="234" width="245" height="32" rx="6" fill="#1A0F0A" stroke="#381F12"/>
+  <text x="594" y="254" fill="#FFF3E6" font-family="monospace" font-size="12">Dear ImGui &amp; HUD</text>
+</svg>
